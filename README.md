@@ -133,13 +133,4 @@ TC-27 (forced server/database failure) and TC-42 (complete ticket-holder privacy
 3. Show the ticket appears as reserved, then sign in as the organizer to check the attendee in and show its status change to checked in.
 4. Return to the event as the ticket owner to show the ticket-holder list; sign out and confirm it is hidden. Briefly show live search and mobile layout.
 
-Record a 2–3 minute screen capture of this flow for submission if a video is required.
 
-## GitHub submission checklist
-
-- Create the repository using `BIT-Y3-G1-<REGNO>-<ProjectShortName>`.
-- Push the complete project source and this README.
-- Add `bemmy2005` as a collaborator in the repository settings.
-- Submit the repository URL and a short project summary on the LMS.
-
-The local workspace is not connected to a GitHub repository; push the project, add the collaborator, and submit the URL yourself before the LMS deadline. The live-demo outline above is not a recorded video.
